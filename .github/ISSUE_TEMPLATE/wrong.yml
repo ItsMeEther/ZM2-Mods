@@ -1,0 +1,12 @@
+name: Something is wrong with a mod
+description: It does not work, it is not theirs, or it does not belong here
+title: "Problem: "
+body:
+  - type: input
+    id: name
+    attributes: { label: Which mod? }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What is wrong? }
+    validations: { required: true }

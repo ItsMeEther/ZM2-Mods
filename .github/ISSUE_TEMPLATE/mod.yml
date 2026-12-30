@@ -1,0 +1,30 @@
+name: Share a mod
+description: Put your mod or map on the list, or a new version of it
+title: "Mod: "
+body:
+  - type: input
+    id: name
+    attributes: { label: Name of the mod }
+    validations: { required: true }
+  - type: input
+    id: file
+    attributes: { label: Address of the .zmmap file, description: "From a release on GitHub: right click on the file, copy link", placeholder: "https://github.com/you/your-page/releases/download/v1/mymap.zmmap" }
+    validations: { required: true }
+  - type: input
+    id: maker
+    attributes: { label: Made by, description: The name the game shows }
+    validations: { required: true }
+  - type: textarea
+    id: about
+    attributes: { label: What is it?, description: "Up to 400 letters. You can drop a picture in here too." }
+    validations: { required: true }
+  - type: input
+    id: licence
+    attributes: { label: What may others do with it?, placeholder: "Anyone may play it, please name me" }
+    validations: { required: true }
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: Rules
+      options:
+        - { label: "I made it myself or may share everything in it, and there is nothing from Call of Duty or other games in it.", required: true }
